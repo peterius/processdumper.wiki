@@ -5,6 +5,7 @@
 + processdumper -p [process id] -n
     dumps images from memory for a process, exe, libs, etc.., _somewhat untested_
 + processdumper -r [output directory]     _probably just for DEBUGging, will remove_
+
     tries to reconstitute half completed dump process
 
 ### Things that might be nice
