@@ -13,3 +13,5 @@
 + do something more interesting with a system driver, for instance:
 + verify IDT hooks
 + checksum pieces of the kernel for comparison database
++ post and pre-hooks should alter data and return values
++ special hooks for hiding processdumper in memory, GetProcAddress, etc..  
