@@ -1,5 +1,3 @@
-_Last Updated 170917_
-
 ### Things it does
 + processdumper -p [process id] -nd
     dumps some api calls to USER documents "processdumper" directory with the name [pid].log or
